@@ -8,3 +8,4 @@ yarn-error.log
 Thumbs.dbg
 .phpunit.result.cache
 phpunit.xml
+config.bat
